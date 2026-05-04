@@ -1,0 +1,28 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+langchain-env/
+venv/
+env/
+
+# 向量库/数据库文件
+chroma_db/
+vector_store/
+*.db
+*.sqlite
+
+# 模型/大文件
+*.bin
+*.pt
+*.pth
+
+# VSCode 配置
+.vscode/
+
+# 日志、临时文件
+*.log
+*.tmp
